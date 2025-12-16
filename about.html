@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - EACT East African Community Transit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<style>
+/* About Page Specific Styles */
+
+/* Page Hero */
+.page-hero {
+    background: linear-gradient(rgba(38, 38, 39, 0.9), rgba(33, 34, 34, 0.9)), url('images/kkk.webp');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.page-hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.page-hero p {
+    font-size: 20px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: var(--secondary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.breadcrumb span {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.breadcrumb i {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* Company Overview */
+.company-overview {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.overview-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.overview-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.overview-stat {
+    text-align: center;
+    flex: 1;
+}
+
+.overview-stat .stat-number {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.overview-stat .stat-label {
+    font-size: 14px;
+    color: var(--gray);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.overview-image .image-container {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.image-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: var(--secondary);
+    color: var(--dark);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* About Content */
+.about-content {
+    padding: 80px 0;
+    background-color: var(--light);
+}
+
+.about-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.about-text h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: var(--gray);
+}
+
+.achievements {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.achievements h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: var(--dark);
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.achievement-item {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--light-gray);
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.achievement-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-item i {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.achievement-item h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.achievement-item p {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 0;
+}
+
+/* Timeline Section */
+.timeline-section {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 50px auto 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: var(--primary);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.timeline-year {
+    flex: 0 0 120px;
+    text-align: center;
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 18px;
+    z-index: 1;
+}
+
+.timeline-content {
+    flex: 0 0 300px;
+    padding: 25px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin: 0 30px;
+    position: relative;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    transform: rotate(45deg);
+    top: 50%;
+    margin-top: -10px;
+}
+
+.timeline-item:nth-child(even) .timeline-content::before {
+    right: -10px;
+}
+
+.timeline-item:nth-child(odd) .timeline-content::before {
+    left: -10px;
+}
+
+.timeline-content h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+/* Mission, Vision & Values */
+.mission-vision {
+    padding: 100px 0;
+    background-color: var(--light);
+}
+
+.mv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.mv-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 40px 30px;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.mv-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.mv-icon {
+    width: 70px;
+    height: 70px;
+    background-color: var(--light-gray);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: var(--primary);
+    font-size: 28px;
+}
+
+.mv-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.mv-card p {
+    color: var(--gray);
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.mv-goal {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--light-gray);
+}
+
+.mv-goal h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.mv-goal ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mv-goal li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--gray);
+    display: flex;
+    align-items: center;
+}
+
+.mv-goal li::before {
+    content: '✓';
+    color: var(--success);
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.values-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.values-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.value-icon {
+    background-color: var(--light-gray);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+/* Team Section */
+.team-section {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.team-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-img {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.team-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.team-card:hover .team-img img {
+    transform: scale(1.05);
+}
+
+.team-social {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: var(--transition);
+}
+
+.team-card:hover .team-social {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.team-social a {
+    width: 35px;
+    height: 35px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.team-social a:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+.team-info {
+    padding: 25px;
+}
+
+.team-info h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.team-role {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.team-desc {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.team-experience {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.team-experience span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Culture Section */
+.culture-section {
+    padding: 100px 0;
+    background-color: var(--light);
+}
+
+.culture-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.culture-text h2 {
+    text-align: left;
+}
+
+.culture-highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.culture-item {
+    padding: 25px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.culture-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.culture-item i {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.culture-item h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.culture-item p {
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+.culture-image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+/* About CTA */
+.about-cta {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.about-cta .cta-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .mv-grid,
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .overview-content,
+    .about-main,
+    .culture-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .timeline::before {
+        left: 30px;
+    }
+    
+    .timeline-item,
+    .timeline-item:nth-child(odd) {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    
+    .timeline-year {
+        flex: 0 0 100px;
+        margin-right: 30px;
+    }
+    
+    .timeline-content {
+        flex: 1;
+        margin: 0;
+    }
+    
+    .timeline-content::before {
+        left: -10px !important;
+        right: auto !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .mv-grid,
+    .team-grid,
+    .culture-highlights,
+    .overview-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .page-hero h1 {
+        font-size: 36px;
+    }
+    
+    .section-title {
+        font-size: 30px;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-cta .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .timeline-year {
+        flex: 0 0 80px;
+        font-size: 16px;
+        padding: 8px 15px;
+    }
+    
+    .team-info {
+        padding: 20px;
+    }
+}
+
+
+</style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">EACT</span>
+                    <span class="logo-sub">East African Community Transit</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <!-- <li><a href="routes.html">Routes</a></li> -->
+                    <!-- <li><a href="trackshippment.html">Track Shipment</a></li> -->
+                    <li><a href="contact.html">Contact</a></li>
+                    <!-- <li><a href="contact.html" class="btn-nav">Get a Quote</a></li> -->
+                     <!-- <li><a href="admin.html">Admin</a></li> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content animate__animated animate__fadeIn">
+                <h1>About EACT</h1>
+                <p>Your trusted logistics partner across East Africa since 2008</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                    <span>About Us</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+        </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section class="company-overview">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-text animate__animated animate__fadeInLeft">
+                    <h2 class="section-title">Our Journey Since 2008</h2>
+                    <p class="section-subtitle">From humble beginnings to becoming East Africa's trusted logistics partner</p>
+                    <div class="overview-stats">
+                        <div class="overview-stat">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                        <div class="overview-stat">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Vehicle Fleet</div>
+                        </div>
+                        <div class="overview-stat">
+                            <div class="stat-number" data-target="6">0</div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="overview-image animate__animated animate__fadeInRight">
+                    <div class="image-container">
+                        <img src="images/OIP.webp">
+                        <div class="image-badge">
+                            <span>Since 2008</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-main">
+                <div class="about-text animate__animated animate__fadeInUp">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2008, East African Community Transits (EACT) began as a small logistics company in Kampala, Uganda, with a vision to transform cargo transportation across the East African region. What started with just three trucks has now grown into one of the region's most reliable logistics providers.</p>
+                    <p>Today, EACT operates a modern fleet of over 500 vehicles and serves clients across six East African countries. Our headquarters remain in Kampala, where we oversee operations spanning Uganda, Kenya, Tanzania, Rwanda, South Sudan, and the Democratic Republic of Congo.</p>
+                    <p>Our success is built on a foundation of reliability, safety, and customer-focused service. We understand the unique challenges of East African logistics and have developed specialized expertise in navigating regional customs procedures, border crossings, and diverse road conditions.</p>
+                    
+                    <div class="achievements">
+                        <h3>Our Achievements</h3>
+                        <div class="achievements-grid">
+                            <div class="achievement-item">
+                                <i class="fas fa-award"></i>
+                                <h4>ISO 9001 Certified</h4>
+                                <p>Quality management system certified</p>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Safety Award 2023</h4>
+                                <p>Excellence in transport safety</p>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-trophy"></i>
+                                <h4>Logistics Provider of the Year</h4>
+                                <p>East Africa Business Awards 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="EACT Modern Warehouse">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>Modern Facilities</h4>
+                                <p>State-of-the-art warehouses across East Africa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our Journey Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2008</div>
+                    <div class="timeline-content">
+                        <h3>Company Founded</h3>
+                        <p>EACT started with 3 trucks, serving local routes in Uganda</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2012</div>
+                    <div class="timeline-content">
+                        <h3>Regional Expansion</h3>
+                        <p>Expanded operations to Kenya and Tanzania with 50+ vehicles</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2016</div>
+                    <div class="timeline-content">
+                        <h3>Fleet Modernization</h3>
+                        <p>Invested in 200 new vehicles with GPS tracking systems</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3>Digital Transformation</h3>
+                        <p>Launched online tracking and booking platform</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3>Current Operations</h3>
+                        <p>500+ vehicles serving 6 countries across East Africa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision & Values -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Guiding Principles</h2>
+                <p class="section-subtitle">The foundation of everything we do at EACT</p>
+            </div>
+            <div class="mv-grid">
+                <div class="mv-card animate__animated animate__fadeInUp">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be East Africa's leading logistics provider, connecting businesses and communities through reliable, efficient, and sustainable cargo transportation solutions.</p>
+                    <div class="mv-goal">
+                        <h4>Goals for 2025</h4>
+                        <ul>
+                            <li>Expand to 8 countries</li>
+                            <li>700+ vehicle fleet</li>
+                            <li>100% renewable energy warehouses</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mv-card animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To deliver exceptional value to our clients by providing safe, timely, and cost-effective logistics services while contributing to the economic growth of the East African region.</p>
+                    <div class="mv-goal">
+                        <h4>Key Objectives</h4>
+                        <ul>
+                            <li>99% on-time delivery rate</li>
+                            <li>Zero cargo loss target</li>
+                            <li>24-hour customer response time</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mv-card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="mv-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <p>The core principles that guide every decision and action at EACT</p>
+                    <ul class="values-list">
+                        <li>
+                            <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <strong>Safety:</strong> Priority on cargo and personnel safety
+                            </div>
+                        </li>
+                        <li>
+                            <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                            <div>
+                                <strong>Reliability:</strong> Consistent, dependable service delivery
+                            </div>
+                        </li>
+                        <li>
+                            <div class="value-icon"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <strong>Transparency:</strong> Clear communication and honest operations
+                            </div>
+                        </li>
+                        <li>
+                            <div class="value-icon"><i class="fas fa-users"></i></div>
+                            <div>
+                                <strong>Customer Focus:</strong> Tailored solutions for each client
+                            </div>
+                        </li>
+                        <li>
+                            <div class="value-icon"><i class="fas fa-balance-scale"></i></div>
+                            <div>
+                                <strong>Integrity:</strong> Ethical business practices always
+                            </div>
+                        </li>
+                        <li>
+                            <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                            <div>
+                                <strong>Innovation:</strong> Embracing technology for better service
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Management Team -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Leadership Team</h2>
+                <p class="section-subtitle">Experienced professionals dedicated to your logistics success</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card animate__animated animate__fadeInUp">
+                    <div class="team-img">
+                        <img src="images/per 1.webp" alt="Ssembatya John">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Ssembatya John</h3>
+                        <p class="team-role">Managing Director & Founder</p>
+                        <p class="team-desc">With over 20 years in logistics, John founded EACT in 2008 and has led its growth across East Africa.</p>
+                        <div class="team-experience">
+                            <span><i class="fas fa-briefcase"></i> 20+ years experience</span>
+                            <span><i class="fas fa-graduation-cap"></i> MBA, Logistics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="team-img">
+                        <img src="images/ppp2.webp" alt="Kivumbi Joram">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Kivumbi Joram</h3>
+                        <p class="team-role">Operations Director</p>
+                        <p class="team-desc">Sarah oversees all transportation operations with expertise in cross-border logistics and customs procedures.</p>
+                        <div class="team-experience">
+                            <span><i class="fas fa-briefcase"></i> 15 years experience</span>
+                            <span><i class="fas fa-graduation-cap"></i> BSc, Supply Chain</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="John Mugisha">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>John Mugisha</h3>
+                        <p class="team-role">Finance Director</p>
+                        <p class="team-desc">John manages EACT's financial operations and strategic investments in fleet expansion.</p>
+                        <div class="team-experience">
+                            <span><i class="fas fa-briefcase"></i> 18 years experience</span>
+                            <span><i class="fas fa-graduation-cap"></i> CPA, Finance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card animate__animated animate__fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=761&q=80" alt="Grace Akello">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Grace Akello</h3>
+                        <p class="team-role">Customer Relations Director</p>
+                        <p class="team-desc">Grace leads our customer service team, ensuring exceptional client experiences across the region.</p>
+                        <div class="team-experience">
+                            <span><i class="fas fa-briefcase"></i> 12 years experience</span>
+                            <span><i class="fas fa-graduation-cap"></i> BA, Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Culture -->
+    <section class="culture-section">
+        <div class="container">
+            <div class="culture-content">
+                <div class="culture-text">
+                    <h2 class="section-title">Our Company Culture</h2>
+                    <p>At EACT, we believe our people are our greatest asset. We foster a culture of excellence, collaboration, and continuous improvement.</p>
+                    <div class="culture-highlights">
+                        <div class="culture-item">
+                            <i class="fas fa-users"></i>
+                            <h4>Team Collaboration</h4>
+                            <p>Cross-functional teams working together towards common goals</p>
+                        </div>
+                        <div class="culture-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Continuous Learning</h4>
+                            <p>Regular training and development programs for all staff</p>
+                        </div>
+                        <div class="culture-item">
+                            <i class="fas fa-hands-helping"></i>
+                            <h4>Community Engagement</h4>
+                            <p>Active participation in local community development projects</p>
+                        </div>
+                        <div class="culture-item">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Sustainability Focus</h4>
+                            <p>Commitment to environmentally responsible logistics practices</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="culture-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="EACT Team Collaboration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section about-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Partner with EACT for Your Logistics Needs</h2>
+                <p>Join hundreds of satisfied clients who trust us with their cargo transportation across East Africa.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                    <a href="services.html" class="btn btn-secondary">Explore Services</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span>EACT</span>
+                        <span class="logo-sub"> East African Community Transits</span>
+                    </div>
+                    <p class="footer-desc">Your reliable logistics partner across East Africa since 2008. We connect businesses and communities through safe, efficient transportation.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="routes.html"><i class="fas fa-chevron-right"></i> Routes</a></li>
+                        <li><a href="tracking.html"><i class="fas fa-chevron-right"></i> Track Shipment</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#road-freight"><i class="fas fa-chevron-right"></i> Road Freight Transport</a></li>
+                        <li><a href="services.html#cross-border"><i class="fas fa-chevron-right"></i> Cross-Border Transport</a></li>
+                        <li><a href="services.html#warehousing"><i class="fas fa-chevron-right"></i> Warehousing & Storage</a></li>
+                        <li><a href="services.html#customs"><i class="fas fa-chevron-right"></i> Customs Support</a></li>
+                        <li><a href="services.html#last-mile"><i class="fas fa-chevron-right"></i> Last-Mile Delivery</a></li>
+                        <li><a href="services.html#special-cargo"><i class="fas fa-chevron-right"></i> Special Cargo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> <span>EACT Headquarters, Kampala, Uganda</span></li>
+                        <li><i class="fas fa-phone"></i> <span>+256 700 000000</span></li>
+                        <li><i class="fas fa-phone"></i> <span>+256 800 000000</span></li>
+                        <li><i class="fas fa-envelope"></i> <span>info@eactlogistics.com</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Mon-Fri: 8:00 AM - 6:00 PM</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Sat: 9:00 AM - 1:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EACT -  East African Community Transits. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('show');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('show') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('show');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Animated Stats Counter
+        function animateStats() {
+            const statElements = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            statElements.forEach(statElement => {
+                const target = parseInt(statElement.getAttribute('data-target'));
+                const increment = target / speed;
+                let current = 0;
+                
+                const updateNumber = () => {
+                    if (current < target) {
+                        current += increment;
+                        statElement.textContent = Math.floor(current);
+                        setTimeout(updateNumber, 1);
+                    } else {
+                        statElement.textContent = target + '+';
+                    }
+                };
+                
+                updateNumber();
+            });
+        }
+
+        // Trigger stats animation when scrolled into view
+        const statsSection = document.querySelector('.company-overview');
+        
+        function checkStatsVisibility() {
+            const rect = statsSection.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 100) {
+                animateStats();
+                window.removeEventListener('scroll', checkStatsVisibility);
+            }
+        }
+        
+        window.addEventListener('scroll', checkStatsVisibility);
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initial check for stats visibility
+            checkStatsVisibility();
+            
+            // Add animation classes to elements as they come into view
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe elements that should animate on scroll
+            document.querySelectorAll('.timeline-item, .culture-item, .achievement-item').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>

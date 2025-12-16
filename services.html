@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - EACT East Africa Cargo Transporters</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<style>
+    /* Services Page Specific Styles */
+
+/* Service Hero */
+.service-hero {
+    background: linear-gradient(rgba(42, 92, 170, 0.9), rgba(30, 64, 128, 0.9)), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Services Navigation */
+.services-nav {
+    background-color: white;
+    padding: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 80px;
+    z-index: 999;
+}
+
+.services-nav-container {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.service-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: var(--transition);
+    min-width: 120px;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.service-nav-item i {
+    font-size: 24px;
+    color: var(--gray);
+    margin-bottom: 8px;
+    transition: var(--transition);
+}
+
+.service-nav-item span {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gray);
+    transition: var(--transition);
+}
+
+.service-nav-item:hover {
+    background-color: var(--light-gray);
+}
+
+.service-nav-item.active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.service-nav-item.active i,
+.service-nav-item.active span {
+    color: white;
+}
+
+/* Services Overview */
+.services-overview {
+    padding: 80px 0;
+    background-color: var(--light);
+}
+
+.services-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.overview-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.overview-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--light-gray);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 24px;
+}
+
+.overview-content h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.overview-content p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* Services Detail */
+.services-detail {
+    padding: 80px 0;
+}
+
+.service-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.service-item.reverse {
+    direction: rtl;
+}
+
+.service-item.reverse .service-detail-text {
+    direction: ltr;
+}
+
+.service-detail-img .image-container {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    height: 500px;
+}
+
+.service-detail-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.image-container:hover img {
+    transform: scale(1.05);
+}
+
+.image-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: var(--secondary);
+    color: var(--dark);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--light-gray);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 24px;
+}
+
+.service-detail-text h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    color: var(--dark);
+}
+
+.service-intro {
+    font-size: 18px;
+    color: var(--gray);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.service-features {
+    margin: 30px 0;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.feature-item i {
+    font-size: 24px;
+    color: var(--primary);
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+
+.feature-item h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.feature-item p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.service-specs,
+.countries-served,
+.warehouse-types,
+.documents-covered,
+.delivery-options,
+.special-cargo-types,
+.facility-features,
+.delivery-tech,
+.certifications,
+.compliance-info {
+    margin: 30px 0;
+}
+
+.service-specs h4,
+.countries-served h4,
+.warehouse-types h4,
+.documents-covered h4,
+.delivery-options h4,
+.special-cargo-types h4,
+.facility-features h4,
+.delivery-tech h4,
+.certifications h4,
+.compliance-info h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.specs-grid,
+.countries-grid,
+.documents-grid,
+.features-grid,
+.tech-features,
+.certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.spec-item,
+.country-item,
+.document-item,
+.tech-item {
+    background-color: var(--light-gray);
+    padding: 15px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.spec-item:hover,
+.country-item:hover,
+.document-item:hover,
+.tech-item:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.spec-item i,
+.document-item i,
+.tech-item i {
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.spec-item:hover i,
+.document-item:hover i,
+.tech-item:hover i {
+    color: white;
+}
+
+.country-item img {
+    width: 40px;
+    height: 27px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.country-item span {
+    display: block;
+    font-weight: 500;
+}
+
+.warehouse-type,
+.cargo-type {
+    background-color: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--light-gray);
+    margin-bottom: 15px;
+    transition: var(--transition);
+}
+
+.warehouse-type:hover,
+.cargo-type:hover {
+    border-color: var(--primary);
+    transform: translateX(5px);
+}
+
+.warehouse-type h4,
+.cargo-type h5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.warehouse-type h4 i,
+.cargo-type i {
+    color: var(--primary);
+}
+
+.options-grid,
+.cargo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.option-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.option-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.option-card i {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.option-card h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.option-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.feature-badge {
+    background-color: var(--light-gray);
+    padding: 10px 15px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.feature-badge i {
+    color: var(--primary);
+}
+
+.cert-badge {
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.compliance-badge {
+    background-color: var(--light-gray);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.compliance-badge i {
+    font-size: 32px;
+    color: var(--primary);
+}
+
+.compliance-badge h5 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.service-benefits {
+    margin: 30px 0;
+}
+
+.service-benefits h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.benefits-list {
+    list-style: none;
+}
+
+.benefits-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.benefits-list i {
+    color: var(--success);
+    font-size: 18px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.benefits-list li strong {
+    color: var(--dark);
+}
+
+.service-cta {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* Comparison Table */
+.comparison-section {
+    padding: 80px 0;
+    background-color: var(--light);
+}
+
+.comparison-table {
+    overflow-x: auto;
+    margin-top: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    background-color: white;
+}
+
+.comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparison-table th {
+    background-color: var(--primary);
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.comparison-table td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.comparison-table tr:hover {
+    background-color: var(--light-gray);
+}
+
+.comparison-table i {
+    color: var(--success);
+}
+
+.table-note {
+    padding: 15px 20px;
+    font-size: 14px;
+    color: var(--gray);
+    font-style: italic;
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.faq-grid {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.faq-item {
+    border: 1px solid var(--light-gray);
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    background-color: var(--light);
+    transition: var(--transition);
+}
+
+.faq-question:hover {
+    background-color: var(--light-gray);
+}
+
+.faq-question h4 {
+    font-size: 18px;
+    color: var(--dark);
+    margin: 0;
+}
+
+.faq-question i {
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.faq-answer {
+    padding: 0 20px;
+    display: none;
+}
+
+.faq-answer p {
+    padding: 20px 0;
+    color: var(--gray);
+    line-height: 1.7;
+}
+
+/* Service CTA */
+.service-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    text-align: center;
+}
+
+.service-cta-content h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.service-cta-content p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .services-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .service-item {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-bottom: 80px;
+    }
+    
+    .service-item.reverse {
+        direction: ltr;
+    }
+    
+    .service-detail-img .image-container {
+        height: 400px;
+    }
+    
+    .options-grid,
+    .cargo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-nav-container {
+        justify-content: flex-start;
+        padding: 10px;
+    }
+    
+    .service-nav-item {
+        min-width: 100px;
+        padding: 10px 15px;
+    }
+    
+    .service-nav-item span {
+        font-size: 12px;
+    }
+    
+    .services-overview-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-detail-text h2 {
+        font-size: 28px;
+    }
+    
+    .specs-grid,
+    .countries-grid,
+    .documents-grid,
+    .features-grid,
+    .tech-features,
+    .certs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .service-cta {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 576px) {
+    .specs-grid,
+    .countries-grid,
+    .documents-grid,
+    .features-grid,
+    .tech-features,
+    .certs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-cta-content h2 {
+        font-size: 32px;
+    }
+    
+    .comparison-table {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">EACT</span>
+                    <span class="logo-sub"> East African Community Transit</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <!-- <li><a href="routes.html">Routes</a></li> -->
+                    <!-- <li><a href="trackshippment.html">Track Shipment</a></li> -->
+                    <li><a href="contact.html">Contact</a></li>
+                    <!-- <li><a href="contact.html" class="btn-nav">Get a Quote</a></li> -->
+                     <!-- <li><a href="admin.html">Admin</a></li> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero service-hero">
+        <div class="container">
+            <div class="page-hero-content animate__animated animate__fadeIn">
+                <h1>Our Logistics Services</h1>
+                <p>Comprehensive end-to-end logistics solutions tailored for East African businesses</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                    <span>Our Services</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+        </div>
+    </section>
+
+    <!-- Services Navigation -->
+    <section class="services-nav">
+        <div class="container">
+            <div class="services-nav-container">
+                <div class="service-nav-item active" data-service="road-freight">
+                    <i class="fas fa-truck"></i>
+                    <span>Road Freight</span>
+                </div>
+                <div class="service-nav-item" data-service="cross-border">
+                    <i class="fas fa-flag"></i>
+                    <span>Cross-Border</span>
+                </div>
+                <div class="service-nav-item" data-service="warehousing">
+                    <i class="fas fa-warehouse"></i>
+                    <span>Warehousing</span>
+                </div>
+                <div class="service-nav-item" data-service="customs">
+                    <i class="fas fa-file-contract"></i>
+                    <span>Customs Support</span>
+                </div>
+                <div class="service-nav-item" data-service="last-mile">
+                    <i class="fas fa-shipping-fast"></i>
+                    <span>Last-Mile Delivery</span>
+                </div>
+                <div class="service-nav-item" data-service="special-cargo">
+                    <i class="fas fa-boxes"></i>
+                    <span>Special Cargo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">End-to-End Logistics Solutions</h2>
+                <p class="section-subtitle">From transportation to warehousing and last-mile delivery, we provide comprehensive logistics services tailored for the East African market.</p>
+            </div>
+            
+            <div class="services-overview-grid">
+                <div class="overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-truck-loading"></i>
+                    </div>
+                    <div class="overview-content">
+                        <h3>500+ Vehicles</h3>
+                        <p>Modern fleet serving all cargo types</p>
+                    </div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="overview-content">
+                        <h3>6 Countries</h3>
+                        <p>Extensive East African network coverage</p>
+                    </div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="overview-content">
+                        <h3>100% Secure</h3>
+                        <p>Cargo insurance and tracking</p>
+                    </div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="overview-content">
+                        <h3>98% On-Time</h3>
+                        <p>Proven track record of reliability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+        <div class="container">
+            <!-- Road Freight Transport -->
+            <div class="service-item animate__animated animate__fadeInUp" id="road-freight">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Road Freight Transport">
+                        <div class="image-badge">
+                            <span>Most Popular</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h2>Road Freight Transport</h2>
+                    </div>
+                    <p class="service-intro">EACT provides reliable and efficient road freight transportation across East Africa. Our modern fleet of trucks and trailers is equipped to handle various cargo types, from general goods to specialized equipment.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <i class="fas fa-truck-loading"></i>
+                            <div>
+                                <h4>Full Truck Load (FTL)</h4>
+                                <p>Dedicated trucks for large volume shipments</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-box"></i>
+                            <div>
+                                <h4>Less Than Truck Load (LTL)</h4>
+                                <p>Cost-effective solutions for smaller shipments</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-temperature-low"></i>
+                            <div>
+                                <h4>Temperature Controlled</h4>
+                                <p>Refrigerated transport for perishable goods</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-specs">
+                        <h4>Specifications</h4>
+                        <div class="specs-grid">
+                            <div class="spec-item">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>Up to 30 tons</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>Various trailer sizes</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Cargo insurance</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-satellite"></i>
+                                <span>GPS tracking</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Modern, well-maintained fleet with 500+ vehicles</li>
+                            <li><i class="fas fa-check-circle"></i> Real-time GPS tracking for shipment monitoring</li>
+                            <li><i class="fas fa-check-circle"></i> Comprehensive cargo insurance options</li>
+                            <li><i class="fas fa-check-circle"></i> Flexible scheduling and route optimization</li>
+                            <li><i class="fas fa-check-circle"></i> Temperature-controlled transport available</li>
+                            <li><i class="fas fa-check-circle"></i> Experienced drivers with regional route expertise</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                        <a href="#road-freight" class="btn btn-outline" onclick="scrollToContact()">Ask a Question</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cross-Border Transport -->
+            <div class="service-item reverse animate__animated animate__fadeInUp" id="cross-border">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="Cross-Border Transport">
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h2>Cross-Border Cargo Transport</h2>
+                    </div>
+                    <p class="service-intro">Navigating cross-border logistics in East Africa requires specialized expertise. EACT has extensive experience with customs procedures, documentation, and border regulations across six countries.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <i class="fas fa-passport"></i>
+                            <div>
+                                <h4>Documentation Handling</h4>
+                                <p>Complete document preparation and processing</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-balance-scale"></i>
+                            <div>
+                                <h4>Customs Clearance</h4>
+                                <p>Expert knowledge of regional customs procedures</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Border Relations</h4>
+                                <p>Established relationships with border officials</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="countries-served">
+                        <h4>Countries Served</h4>
+                        <div class="countries-grid">
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/ug.png" alt="Uganda">
+                                <span>Uganda</span>
+                            </div>
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/ke.png" alt="Kenya">
+                                <span>Kenya</span>
+                            </div>
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/tz.png" alt="Tanzania">
+                                <span>Tanzania</span>
+                            </div>
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/rw.png" alt="Rwanda">
+                                <span>Rwanda</span>
+                            </div>
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/ss.png" alt="South Sudan">
+                                <span>South Sudan</span>
+                            </div>
+                            <div class="country-item">
+                                <img src="https://flagcdn.com/w320/cd.png" alt="DR Congo">
+                                <span>DR Congo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Expert knowledge of regional customs procedures</li>
+                            <li><i class="fas fa-check-circle"></i> Pre-clearance arrangements for faster processing</li>
+                            <li><i class="fas fa-check-circle"></i> Complete documentation preparation assistance</li>
+                            <li><i class="fas fa-check-circle"></i> Established relationships with border officials</li>
+                            <li><i class="fas fa-check-circle"></i> Minimized border delays and optimized transit times</li>
+                            <li><i class="fas fa-check-circle"></i> Duty and tax calculation and advisory services</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warehousing & Storage -->
+            <div class="service-item animate__animated animate__fadeInUp" id="warehousing">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Warehousing & Storage">
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <h2>Warehousing & Storage Solutions</h2>
+                    </div>
+                    <p class="service-intro">Our strategically located warehouses provide secure storage solutions across East Africa. Whether you need short-term storage or long-term inventory management, we have facilities to meet your needs.</p>
+                    
+                    <div class="warehouse-types">
+                        <div class="warehouse-type">
+                            <h4><i class="fas fa-building"></i> Standard Warehousing</h4>
+                            <p>Secure storage with 24/7 monitoring and basic inventory management</p>
+                        </div>
+                        <div class="warehouse-type">
+                            <h4><i class="fas fa-snowflake"></i> Climate Controlled</h4>
+                            <p>Temperature and humidity regulated storage for sensitive goods</p>
+                        </div>
+                        <div class="warehouse-type">
+                            <h4><i class="fas fa-box-open"></i> Distribution Centers</h4>
+                            <p>Strategic locations for efficient regional distribution</p>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Strategic locations across major East African cities</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 security with CCTV monitoring and access control</li>
+                            <li><i class="fas fa-check-circle"></i> Climate-controlled options for temperature-sensitive goods</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced inventory management systems with real-time tracking</li>
+                            <li><i class="fas fa-check-circle"></i> Flexible storage terms and scalable space options</li>
+                            <li><i class="fas fa-check-circle"></i> Integrated logistics with transportation services</li>
+                        </ul>
+                    </div>
+
+                    <div class="facility-features">
+                        <h4>Facility Features</h4>
+                        <div class="features-grid">
+                            <div class="feature-badge">
+                                <i class="fas fa-camera"></i>
+                                <span>CCTV Surveillance</span>
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-fire-extinguisher"></i>
+                                <span>Fire Protection</span>
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-truck-loading"></i>
+                                <span>Loading Docks</span>
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>Climate Control</span>
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>24/7 Security</span>
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-wifi"></i>
+                                <span>Digital Tracking</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Request Storage Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customs & Documentation Support -->
+            <div class="service-item reverse animate__animated animate__fadeInUp" id="customs">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Customs Support">
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h2>Customs & Documentation Support</h2>
+                    </div>
+                    <p class="service-intro">Navigating customs regulations can be challenging. Our team of experts handles all documentation requirements for smooth cross-border movement of your goods across East Africa.</p>
+                    
+                    <div class="documents-covered">
+                        <h4>Documents We Handle</h4>
+                        <div class="documents-grid">
+                            <div class="document-item">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                                <span>Commercial Invoices</span>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-passport"></i>
+                                <span>Certificates of Origin</span>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-clipboard-list"></i>
+                                <span>Packing Lists</span>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-medical"></i>
+                                <span>Health Certificates</span>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-balance-scale"></i>
+                                <span>Customs Declarations</span>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-truck-loading"></i>
+                                <span>Transport Documents</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Expert documentation preparation and verification</li>
+                            <li><i class="fas fa-check-circle"></i> Up-to-date knowledge of regional regulatory changes</li>
+                            <li><i class="fas fa-check-circle"></i> Full customs brokerage services for all East African countries</li>
+                            <li><i class="fas fa-check-circle"></i> Duty and tax calculation and advisory services</li>
+                            <li><i class="fas fa-check-circle"></i> Fast-track clearance options for urgent shipments</li>
+                            <li><i class="fas fa-check-circle"></i> Regular compliance updates and advisory services</li>
+                        </ul>
+                    </div>
+
+                    <div class="compliance-info">
+                        <div class="compliance-badge">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h5>Compliance Guarantee</h5>
+                                <p>100% regulatory compliance across all East African borders</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Get Customs Support</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Last-Mile Delivery -->
+            <div class="service-item animate__animated animate__fadeInUp" id="last-mile">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Last-Mile Delivery">
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h2>Last-Mile Delivery Solutions</h2>
+                    </div>
+                    <p class="service-intro">The final leg of delivery is often the most critical. EACT provides efficient last-mile delivery services to ensure your goods reach their final destination promptly and in perfect condition.</p>
+                    
+                    <div class="delivery-options">
+                        <h4>Delivery Options</h4>
+                        <div class="options-grid">
+                            <div class="option-card">
+                                <i class="fas fa-city"></i>
+                                <h5>Urban Delivery</h5>
+                                <p>Same-day delivery in major cities</p>
+                            </div>
+                            <div class="option-card">
+                                <i class="fas fa-tree"></i>
+                                <h5>Rural Delivery</h5>
+                                <p>Extended network coverage to remote areas</p>
+                            </div>
+                            <div class="option-card">
+                                <i class="fas fa-industry"></i>
+                                <h5>Industrial Zones</h5>
+                                <p>Specialized delivery to industrial parks</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Timely urban and rural delivery across East Africa</li>
+                            <li><i class="fas fa-check-circle"></i> Digital proof of delivery with signature capture</li>
+                            <li><i class="fas fa-check-circle"></i> Flexible delivery windows to suit your schedule</li>
+                            <li><i class="fas fa-check-circle"></i> Special handling for fragile and sensitive goods</li>
+                            <li><i class="fas fa-check-circle"></i> Same-day and next-day delivery options available</li>
+                            <li><i class="fas fa-check-circle"></i> Real-time delivery tracking and notifications</li>
+                        </ul>
+                    </div>
+
+                    <div class="delivery-tech">
+                        <h4>Delivery Technology</h4>
+                        <div class="tech-features">
+                            <div class="tech-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Mobile Tracking App</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-qrcode"></i>
+                                <span>QR Code Scanning</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-signature"></i>
+                                <span>E-Signature Capture</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-bell"></i>
+                                <span>SMS Notifications</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Schedule Delivery</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Cargo (New Service) -->
+            <div class="service-item reverse animate__animated animate__fadeInUp" id="special-cargo">
+                <div class="service-detail-img">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Special Cargo Transport">
+                    </div>
+                </div>
+                <div class="service-detail-text">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h2>Special Cargo Transport</h2>
+                    </div>
+                    <p class="service-intro">For goods that require special handling, EACT offers specialized transport solutions. Our expertise covers hazardous materials, oversized cargo, high-value goods, and temperature-sensitive products.</p>
+                    
+                    <div class="special-cargo-types">
+                        <h4>Special Cargo Types</h4>
+                        <div class="cargo-grid">
+                            <div class="cargo-type">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <h5>Hazardous Materials</h5>
+                                <p>ADR certified transport for dangerous goods</p>
+                            </div>
+                            <div class="cargo-type">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                <h5>Oversized Cargo</h5>
+                                <p>Specialized trailers for oversized shipments</p>
+                            </div>
+                            <div class="cargo-type">
+                                <i class="fas fa-gem"></i>
+                                <h5>High-Value Goods</h5>
+                                <p>Secure transport with armed escort options</p>
+                            </div>
+                            <div class="cargo-type">
+                                <i class="fas fa-pills"></i>
+                                <h5>Pharmaceuticals</h5>
+                                <p>GMP compliant temperature-controlled transport</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-benefits">
+                        <h4>Key Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> ADR certified transport for hazardous materials</li>
+                            <li><i class="fas fa-check-circle"></i> Specialized equipment for oversized cargo</li>
+                            <li><i class="fas fa-check-circle"></i> Secure transport solutions for high-value goods</li>
+                            <li><i class="fas fa-check-circle"></i> GMP compliant pharmaceutical transport</li>
+                            <li><i class="fas fa-check-circle"></i> Expert handling of fragile and sensitive items</li>
+                            <li><i class="fas fa-check-circle"></i> Comprehensive insurance coverage options</li>
+                        </ul>
+                    </div>
+
+                    <div class="certifications">
+                        <h4>Certifications</h4>
+                        <div class="certs-grid">
+                            <div class="cert-badge">
+                                <span>ADR Certified</span>
+                            </div>
+                            <div class="cert-badge">
+                                <span>ISO 9001</span>
+                            </div>
+                            <div class="cert-badge">
+                                <span>GDP Compliant</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cta">
+                        <a href="contact.html" class="btn btn-primary">Discuss Special Requirements</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Comparison Table -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Service Comparison</h2>
+                <p class="section-subtitle">Choose the right service for your logistics needs</p>
+            </div>
+            
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>Best For</th>
+                            <th>Transit Time*</th>
+                            <th>Tracking</th>
+                            <th>Insurance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Road Freight</td>
+                            <td>Large volume shipments</td>
+                            <td>2-5 days</td>
+                            <td><i class="fas fa-check"></i> GPS</td>
+                            <td><i class="fas fa-check"></i> Available</td>
+                        </tr>
+                        <tr>
+                            <td>Cross-Border</td>
+                            <td>International shipments</td>
+                            <td>3-7 days</td>
+                            <td><i class="fas fa-check"></i> GPS</td>
+                            <td><i class="fas fa-check"></i> Available</td>
+                        </tr>
+                        <tr>
+                            <td>Warehousing</td>
+                            <td>Storage & distribution</td>
+                            <td>N/A</td>
+                            <td><i class="fas fa-check"></i> Inventory</td>
+                            <td><i class="fas fa-check"></i> Included</td>
+                        </tr>
+                        <tr>
+                            <td>Last-Mile</td>
+                            <td>Final delivery</td>
+                            <td>Same day</td>
+                            <td><i class="fas fa-check"></i> Real-time</td>
+                            <td><i class="fas fa-check"></i> Available</td>
+                        </tr>
+                        <tr>
+                            <td>Special Cargo</td>
+                            <td>Specialized goods</td>
+                            <td>Custom</td>
+                            <td><i class="fas fa-check"></i> Enhanced</td>
+                            <td><i class="fas fa-check"></i> Required</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="table-note">*Transit times vary based on distance and route conditions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Find answers to common questions about our services</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What documents are required for cross-border transport?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For cross-border transport, we typically require commercial invoice, certificate of origin, packing list, and any specific permits required for the cargo type. Our customs support team will guide you through all documentation requirements.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer cargo insurance?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer comprehensive cargo insurance options for all our transportation services. Insurance coverage can be tailored to your specific needs and cargo value.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How can I track my shipment?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All shipments are equipped with GPS tracking. You can track your shipment in real-time through our website or mobile app using your unique tracking number.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What is your coverage area in East Africa?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We serve all major cities and towns in Uganda, Kenya, Tanzania, Rwanda, South Sudan, and DR Congo, with extensive network coverage across the region.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="service-cta">
+        <div class="container">
+            <div class="service-cta-content animate__animated animate__pulse animate__infinite">
+                <h2>Ready to Optimize Your Logistics?</h2>
+                <p>Contact our logistics experts today for a customized solution that meets your business needs.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+                    <a href="tel:+256700000000" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span>EACT</span>
+                        <span class="logo-sub"> East African Community Transit</span>
+                    </div>
+                    <p class="footer-desc">Your reliable logistics partner across East Africa since 2008. We connect businesses and communities through safe, efficient transportation.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="routes.html"><i class="fas fa-chevron-right"></i> Routes</a></li>
+                        <li><a href="tracking.html"><i class="fas fa-chevron-right"></i> Track Shipment</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#road-freight"><i class="fas fa-chevron-right"></i> Road Freight Transport</a></li>
+                        <li><a href="services.html#cross-border"><i class="fas fa-chevron-right"></i> Cross-Border Transport</a></li>
+                        <li><a href="services.html#warehousing"><i class="fas fa-chevron-right"></i> Warehousing & Storage</a></li>
+                        <li><a href="services.html#customs"><i class="fas fa-chevron-right"></i> Customs Support</a></li>
+                        <li><a href="services.html#last-mile"><i class="fas fa-chevron-right"></i> Last-Mile Delivery</a></li>
+                        <li><a href="services.html#special-cargo"><i class="fas fa-chevron-right"></i> Special Cargo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> <span>EACT Headquarters, Kampala, Uganda</span></li>
+                        <li><i class="fas fa-phone"></i> <span>+256 700 000000</span></li>
+                        <li><i class="fas fa-phone"></i> <span>+256 800 000000</span></li>
+                        <li><i class="fas fa-envelope"></i> <span>info@eactlogistics.com</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Mon-Fri: 8:00 AM - 6:00 PM</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Sat: 9:00 AM - 1:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EACT -  East African Community Transit. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('show');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('show') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('show');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Services Navigation
+        const serviceNavItems = document.querySelectorAll('.service-nav-item');
+        const serviceSections = document.querySelectorAll('.service-item');
+        
+        serviceNavItems.forEach(item => {
+            item.addEventListener('click', () => {
+                // Remove active class from all items
+                serviceNavItems.forEach(navItem => navItem.classList.remove('active'));
+                // Add active class to clicked item
+                item.classList.add('active');
+                
+                // Scroll to corresponding section
+                const serviceId = item.getAttribute('data-service');
+                const targetSection = document.getElementById(serviceId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Update active service nav on scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            serviceSections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            serviceNavItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('data-service') === current) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                // Toggle current FAQ
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+                icon.classList.toggle('fa-chevron-up');
+                icon.classList.toggle('fa-chevron-down');
+                
+                // Close other FAQs
+                faqQuestions.forEach(otherQuestion => {
+                    if (otherQuestion !== question) {
+                        const otherAnswer = otherQuestion.nextElementSibling;
+                        const otherIcon = otherQuestion.querySelector('i');
+                        otherAnswer.style.display = 'none';
+                        otherIcon.classList.remove('fa-chevron-up');
+                        otherIcon.classList.add('fa-chevron-down');
+                    }
+                });
+            });
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                }
+            });
+        }, observerOptions);
+
+        // Observe service sections
+        document.querySelectorAll('.service-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
